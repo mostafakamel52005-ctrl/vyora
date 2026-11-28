@@ -1,0 +1,1 @@
+-- Seed data lives in the app (src/lib/foods.js, src/lib/exercises.js). Importing it here needs verified nutrition values and exercise media licenses first.

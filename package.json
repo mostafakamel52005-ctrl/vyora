@@ -1,0 +1,22 @@
+{
+  "name": "vyora",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "description": "VYORA - Your Body. Your Evolution. Fitness, nutrition and body analytics (AR/EN)",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "test": "node --test tests/engine.test.mjs tests/chat-fn.test.mjs tests/foods.test.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.8"
+  }
+}
